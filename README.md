@@ -8,7 +8,7 @@ I'm working right now on [Welo: Social Network](https://play.google.com/apps/tes
 
 If you find someone with the username **zjunior06** on any platform, feel free to say hi!
 
-If you have any questions, just shoot me a text on **[Telegram](https://t.me/jnralncr)**.
+If you have any questions, just shoot me a text on **[Telegram](https://t.me/zjunior06)**.
 
 **Have a nice day :)**
 
