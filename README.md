@@ -6,7 +6,7 @@ My current devices is the Pocophone F1 (beryllium). :P
 
 If you find someone with the username **zjunior06** on any platform, feel free to say hi!
 
-If you have any questions, just shoot me a text on **[Telegram](https://t.me/zjunior06)**.
+If you have any questions, just shoot me a text on **[Telegram](https://t.me/jnralncr)**.
 
 **Have a nice day :)**
 
