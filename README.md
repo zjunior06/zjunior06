@@ -4,7 +4,7 @@ This is Zilberto Junior, and I'm popularly known around the internet as **zjunio
 
 My current devices is the Poco X6 (garnet). :P
 
-I'm working right now on [Welo: Social Network](https://play.google.com/apps/testing/net.zchat) [Welo: Social Network on Web](https://web.weloapp.com.br)
+I'm working right now on [Welo: Social Network](https://play.google.com/apps/testing/net.zchat), [Welo: Social Network on Web](https://web.weloapp.com.br)
 
 If you find someone with the username **zjunior06** on any platform, feel free to say hi!
 
