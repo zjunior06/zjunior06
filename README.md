@@ -10,4 +10,4 @@ If you have any questions, just shoot me a text on **[Telegram](https://t.me/jnr
 
 **Have a nice day :)**
 
-[![zjunior06 github stats](https://github-readme-stats.vercel.app/api?username=zjunior06&hide=issues&show_icons=true&include_all_commits=true&theme=dracula)](https://github.com/zjunior06)
+[![Junior's GitHub stats](https://github-stats-extended.vercel.app/api?username=zjunior06)](https://github.com/stats-organization/github-stats-extended)
